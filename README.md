@@ -72,7 +72,7 @@ dotnet add package RadioCodeCalculator
 Or add a `PackageReference` to your `.csproj` file:
 
 ```
-<PackageReference Include="RadioCodeCalculator" Version="1.0.0" />
+<PackageReference Include="RadioCodeCalculator" Version="1.0.1" />
 ```
 
 This repository does **not** publish the package to [nuget.org](https://www.nuget.org/packages/RadioCodeCalculator) automatically. To consume the library from a local build, create a package with `dotnet pack` (see the project under `src/RadioCodeCalculator`) and add it using a local feed folder, or reference the project directly with a `ProjectReference`.
@@ -90,7 +90,9 @@ The installation packages have been uploaded to repositories for several popular
 | ![Packagist repository for PHP and Composer](https://raw.githubusercontent.com/PELock/Radio-Code-Calculator-CSharp/main/img/repo-packagist-composer.png) | PHP | Add the following line to `require` section of your `composer.json` file `"pelock/radio-code-calculator": "*"` | [Packagist](https://packagist.org/packages/pelock/radio-code-calculator) | [Sources](https://github.com/PELock/Radio-Code-Calculator-PHP)
 | ![PyPI repository for Python](https://raw.githubusercontent.com/PELock/Radio-Code-Calculator-CSharp/main/img/repo-pypi.png) | Python | Run `pip install radio-code-calculator` | [PyPi](https://pypi.org/project/radio-code-calculator/) | [Sources](https://github.com/PELock/Radio-Code-Calculator-Python)
 | ![NPM repository for JavaScript and TypeScript](https://raw.githubusercontent.com/PELock/Radio-Code-Calculator-CSharp/main/img/repo-npm.png) | JavaScript, TypeScript | Run `npm i radio-code-calculator` or add the following to `dependencies` section of your `package.json` file `"dependencies": { "radio-code-calculator": "latest" },` | [NPM](https://www.npmjs.com/package/radio-code-calculator) | [Sources](https://github.com/PELock/Radio-Code-Calculator-JavaScript)
-| ![NuGet repository for .NET](https://raw.githubusercontent.com/PELock/Radio-Code-Calculator-CSharp/main/img/nuget-favicon.ico) | C#, .NET | Run `dotnet add package RadioCodeCalculator` or add `<PackageReference Include="RadioCodeCalculator" Version="1.0.0" />` to your `.csproj` | [NuGet listing](https://www.nuget.org/packages/RadioCodeCalculator) (after you publish) | [Sources](https://github.com/PELock/Radio-Code-Calculator-CSharp)
+| ![NuGet repository for .NET](https://raw.githubusercontent.com/PELock/Radio-Code-Calculator-CSharp/main/img/nuget-favicon.ico) | C#, .NET | Run `dotnet add package RadioCodeCalculator` or add `<PackageReference Include="RadioCodeCalculator" Version="1.0.1" />` to your `.csproj` | [NuGet listing](https://www.nuget.org/packages/RadioCodeCalculator) (after you publish) | [Sources](https://github.com/PELock/Radio-Code-Calculator-CSharp)
+| ![Rust / Cargo crates.io](https://raw.githubusercontent.com/PELock/Radio-Code-Calculator-CSharp/main/img/repo-crates.png) | Rust | Run `cargo add radio-code-calculator` or add `radio-code-calculator = "1.0.0"` to `[dependencies]` in `Cargo.toml` | [crates.io](https://crates.io/crates/radio-code-calculator) | [Sources](https://github.com/PELock/Radio-Code-Calculator-Rust)
+
 
 ## Usage examples
 
